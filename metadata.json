@@ -1,0 +1,8 @@
+{
+  "name": "vamenar E-Commerce",
+  "description": "A modern e-commerce platform to buy solar panels, batteries, inverters, and other renewable energy equipment for a sustainable future.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
